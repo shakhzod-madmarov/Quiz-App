@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <h1 class="header__title">Quiz Time!</h1>
+      <p class="header__subtitle">Choose a subject and test your knowledge!</p>
+      <nav class="header__nav" aria-label="Subjects">
+        <ul class="header__subject-list">
+          <li class="header__subject-item">
+            <button class="header__subject-btn" data-subject="web">
+              Web Development
+            </button>
+          </li>
+          <li class="header__subject-item">
+            <button class="header__subject-btn" data-subject="history">
+              History
+            </button>
+          </li>
+          <li class="header__subject-item">
+            <button class="header__subject-btn" data-subject="geography">
+              Geography
+            </button>
+          </li>
+          <li class="header__subject-item">
+            <button class="header__subject-btn" data-subject="math">
+              Math
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__dark-mode">
+        <input
+          type="checkbox"
+          id="darkModeToggle"
+          class="header__dark-mode-toggle"
+          aria-label="Toggle dark mode"
+        />
+        <label for="darkModeToggle" class="header__dark-mode-label">
+          <span class="header__dark-mode-circle"></span>
+        </label>
+      </div>
+    </header>
+    <main class="main">
+      <section class="quiz screen" id="quiz">
+        <h2 class="quiz__title" id="questionTitle">Question</h2>
+        <div class="quiz__info">
+          <p class="quiz__counter">
+            Question <span id="currentQuestion">1</span> of
+            <span id="totalQuestions">5</span>
+          </p>
+          <p class="quiz__score">Score: <span id="score">0</span></p>
+          <p class="quiz__timer">Time left: <span id="timeLeft">7</span>s</p>
+        </div>
+        <ul class="quiz__list" id="questionsList"></ul>
+        <div class="quiz__progress-container">
+          <div class="quiz__progress-fill" id="progressFill"></div>
+        </div>
+        <p class="quiz__progress-text">
+          Progress: <span id="progressPercent">0%</span>
+        </p>
+      </section>
+      <section class="result screen" id="result">
+        <h2 class="result__title">Quiz Results</h2>
+        <p class="result__score-text">
+          You scored <span id="resultFinal">0</span> of
+          <span id="resultMax">5</span>
+        </p>
+        <p class="result__message" id="resultMessage"></p>
+        <p class="result__previous">
+          Previous score: <span id="previousScore">0</span>
+        </p>
+        <div class="result__buttons">
+          <button class="result__btn" id="restartSameBtn">
+            Restart Same Subject
+          </button>
+          <button class="result__btn" id="backToSubjectsBtn">
+            Choose Another Subject
+          </button>
+        </div>
+      </section>
+    </main>
+    <script src="scripts.js"></script>
+  </body>
+</html>
